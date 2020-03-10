@@ -27,7 +27,7 @@ public class MyCustomFileType : FileType
 ```c#
 using FileTypeChecker.Abstracts;
 
- class MyCustomFileTypeWithManyVersions : FileType
+ public class MyCustomFileTypeWithManyVersions : FileType
  {
      private static readonly string name = "My Super Cool Custom Type 1.0";
      private static readonly string extension = "ext2";
