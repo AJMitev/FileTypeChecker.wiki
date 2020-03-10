@@ -24,6 +24,8 @@ using (var fileStream = File.OpenRead("myFileLocation"))
     IFileType fileType = FileTypeValidator.GetFileType(fileStream);
     Console.WriteLine("Type Name: {0}", fileType.Name);
     Console.WriteLine("Type Extension: {0}", fileType.Extension);
+    Console.WriteLine("Is Image?: {0}", fileStream.IsImage());
+    Console.WriteLine("Is Bitmap?: {0}", fileStream.Is<Bitmap>());
 }
 ```
 
