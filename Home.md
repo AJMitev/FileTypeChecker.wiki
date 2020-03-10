@@ -27,7 +27,7 @@ using (var fileStream = File.OpenRead("myFileLocation"))
 }
 ```
 
-Find more samples [here](asdasdsa).
+Find more samples [here](/Samples).
 
 ## What types of file are supported?
 Currently FileTypeChecker recognizes following file types:
