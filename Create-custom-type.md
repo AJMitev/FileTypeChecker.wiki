@@ -1,4 +1,6 @@
-In order to create new identifiable type you should inherit FileType class. When you do this you will be notice that the parent class has two constructors with different signatures.
+In order to create new identifiable type you should do **two** important things. The **first** one is to inherit FileType class. The **second** one is to have parameterless constructor. 
+
+Few moments after you inherit the base class you will notice that he has two constructors with different signatures. All of them accepts name and extension but the difference is in magicBytes that can be used. You should implement **only** one of them. The reason of this two constructors is because you can face two different scenarios - you will have one array of bytes that can identify your type or you will have two or more arrays that can identify the type and we want to cover both cases.
 
 ```c#
 public FileType(string name, string extension, byte[] magicBytes){}       
@@ -7,9 +9,10 @@ public FileType(string name, string extension, byte[] magicBytes){}
 ```c#
 public FileType(string name, string extension, byte[][] magicBytesJaggedArray){}       
 ```
-The first one will be used in cases when the current type of file has only one variation of bytes. The second one will be helpful in situation where our type can has multiple bytes variation.
+The first you should use if your custom type has one variation of bytes that identifies it. The second constructor will be helpful in situation where you group some types into one custom type or the type has multiple versions and they are represented by different bytes.
 
-Here is the code sample how your custom class should be implemented
+### Final result
+The description above sounds reasonable, right? Because of that reason your final implementation should be looking like that.
 
 ```c#
 using FileTypeChecker.Abstracts;
