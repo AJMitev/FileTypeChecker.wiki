@@ -29,7 +29,7 @@ using (var fileStream = File.OpenRead("myFileLocation"))
 }
 ```
 
-If you are interested in finding more samples please use our [wiki page](./samples).
+If you are interested in finding more samples please use our [wiki page](./How-to-use%3F).
 
 ## What types of file are supported?
-Currently FileTypeChecker is able to identify 22 different types but also you are able to register your own types. For more information please visit our [wiki page](./What-types-of-file-are-supported)
+Currently FileTypeChecker is able to identify 22 different types but also you are able to register your own types. For more information please visit our [wiki page](./What-types-of-file-are-supported%3F)
