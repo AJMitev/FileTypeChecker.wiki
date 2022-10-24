@@ -42,7 +42,7 @@ using FileTypeChecker.Abstracts;
 ```
 
 ### Register custom types
-Because for every developer customization is very important we provide you with mechanism to register your own custom types. All types and the validation functionality are initialized once your app is started so to do register your out types you should use this code in configuration point of your application.
+Once you are finished with the implementation now it is time to register your own custom type. All types and validation functionalities are initialized once the app is started via reflection. In order your type to be recognized point the assembly where it is located by putting this code in your app configuration method.
 
 ```c#
 FileTypeValidator.RegisterCustomTypes(typeof(MyCustomFileType).Assembly);
