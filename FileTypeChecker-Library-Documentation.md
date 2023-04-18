@@ -24,3 +24,42 @@ using FileTypeChecker;
 
 string fileType = FileTypeChecker.CheckFileType(filePath);
 Console.WriteLine("The file type is: " + fileType);
+```
+
+You can also check the file type by passing a Stream object:
+
+```csharp
+using FileTypeChecker;
+
+// ...
+
+using (FileStream stream = new FileStream(filePath, FileMode.Open))
+{
+    string fileType = FileTypeChecker.CheckFileType(stream);
+    Console.WriteLine("The file type is: " + fileType);
+}
+```
+## Supported File Types
+FileTypeChecker can determine the file type for the following file types:
+
+BMP
+GIF
+PNG
+JPEG
+TIFF
+PDF
+ZIP
+RAR
+7Z
+MP3
+WAV
+AVI
+MP4
+MOV
+MKV
+
+## Contributing
+If you find a bug or want to suggest a new feature, please open an issue on the GitHub repository. Pull requests are also welcome.
+
+## License
+FileTypeChecker is licensed under the MIT License. See the LICENSE file in the GitHub repository for more information.
