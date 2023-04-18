@@ -1,5 +1,3 @@
-# FileTypeChecker Library Documentation
-
 FileTypeChecker is a C# library that allows you to determine the file type of a given file based on its binary signature. 
 
 ## Installation
